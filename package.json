@@ -1,0 +1,37 @@
+{
+  "name": "usecontexthook",
+  "version": "1.0.0",
+  "description": "hook useContext theme light dark",
+  "scripts": {
+    "test": "jest",
+  "dev": "parcel index.html",
+  "build": "parcel build index.html"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bhavanalalam/React.git"
+  },
+  "keywords": [
+    "hook",
+    "useContext",
+    "theme",
+    "light",
+    "dark"
+  ],
+  "author": "bhavana",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/bhavanalalam/React/issues"
+  },
+  "homepage": "https://github.com/bhavanalalam/React#readme",
+  "devDependencies": {
+    "@babel/core": "^7.28.5",
+    "@babel/preset-env": "^7.28.5",
+    "@babel/preset-react": "^7.28.5",
+    "parcel": "^2.16.0"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  }
+}
